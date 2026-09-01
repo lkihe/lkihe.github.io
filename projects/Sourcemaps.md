@@ -23,5 +23,5 @@ For years I have been making maps for various games in the Source engine and hav
 
 <img class="img-fluid" src="/img/sourcemaps/havenone.jpg">
 
-
+My latest source map was the map [onelane](https://gamebanana.com/wips/95034) for the upcomming game, Deadlock. It was the third ever playable community map and has gained at least 900 downloads. 
 
