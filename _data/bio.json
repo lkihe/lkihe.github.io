@@ -21,7 +21,7 @@
   "skills": [
     {
       "name": "Languages and Frameworks",
-      "keywords": [ "C", "C++", "Java", "Javascript", "Typescript", "HTML", "NextJS" ]
+      "keywords": [ "C", "C++", "Java", "Javascript", "Typescript", "HTML", "NextJS", "Python" ]
     },
     {
       "name": "Toolsets/OS",
@@ -31,7 +31,7 @@
   "education": [
     {
       "institution": "University of Hawaii, Honolulu, HI",
-      "area": "Information and Computer Science (expected Fall, 2027)",
+      "area": "Information and Computer Science (expected Fall, 2026)",
       "studyType": "B.S.",
       "startDate": "2022-08-10",
       "endDate": "Present",
